@@ -1,0 +1,56 @@
+{
+  "name": "gt-mention-tracker",
+  "version": "1.0.0",
+  "description": "WordPress plugin to track and manage article mentions from Gutenberg Times newsletters with automated social media posting",
+  "author": "Birgit Pauli-Haack",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress",
+    "gutenberg",
+    "newsletter",
+    "social-media",
+    "automation"
+  ],
+  "homepage": "https://github.com/bph/gt-mention-tracker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bph/gt-mention-tracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bph/gt-mention-tracker/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "scripts": {
+    "build": "wp-scripts build",
+    "dev": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src",
+    "lint:css": "wp-scripts lint-style src",
+    "format": "wp-scripts format src",
+    "check-engines": "wp-scripts check-engines",
+    "check-licenses": "wp-scripts check-licenses",
+    "test:unit": "wp-scripts test-unit-js",
+    "packages-update": "wp-scripts packages-update"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^27.3.0"
+  },
+  "dependencies": {
+    "@wordpress/api-fetch": "^6.44.0",
+    "@wordpress/components": "^25.13.0",
+    "@wordpress/data": "^9.17.0",
+    "@wordpress/dataviews": "^1.0.0",
+    "@wordpress/element": "^5.24.0",
+    "@wordpress/i18n": "^4.47.0",
+    "@wordpress/notices": "^4.15.0",
+    "@wordpress/url": "^3.48.0"
+  },
+  "wp-scripts": {
+    "entry": {
+      "admin": "./src/index.js",
+      "admin-style": "./src/style.scss"
+    }
+  }
+}
